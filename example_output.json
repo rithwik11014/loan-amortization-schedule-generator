@@ -1,0 +1,197 @@
+{
+    "amortizationSchedule": [
+        {
+            "endingBalance": 96292.65,
+            "installmentNumber": 1,
+            "interestPaid": 1000.0,
+            "paymentDate": "2024-02-01",
+            "principalPaid": 3707.35,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 92548.23,
+            "installmentNumber": 2,
+            "interestPaid": 962.93,
+            "paymentDate": "2024-03-01",
+            "principalPaid": 3744.42,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 88766.37,
+            "installmentNumber": 3,
+            "interestPaid": 925.48,
+            "paymentDate": "2024-04-01",
+            "principalPaid": 3781.86,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 84946.68,
+            "installmentNumber": 4,
+            "interestPaid": 887.66,
+            "paymentDate": "2024-05-01",
+            "principalPaid": 3819.68,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 81088.8,
+            "installmentNumber": 5,
+            "interestPaid": 849.47,
+            "paymentDate": "2024-06-01",
+            "principalPaid": 3857.88,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 77192.34,
+            "installmentNumber": 6,
+            "interestPaid": 810.89,
+            "paymentDate": "2024-07-01",
+            "principalPaid": 3896.46,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 73256.92,
+            "installmentNumber": 7,
+            "interestPaid": 771.92,
+            "paymentDate": "2024-08-01",
+            "principalPaid": 3935.42,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 69282.14,
+            "installmentNumber": 8,
+            "interestPaid": 732.57,
+            "paymentDate": "2024-09-01",
+            "principalPaid": 3974.78,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 65267.62,
+            "installmentNumber": 9,
+            "interestPaid": 692.82,
+            "paymentDate": "2024-10-01",
+            "principalPaid": 4014.53,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 61212.95,
+            "installmentNumber": 10,
+            "interestPaid": 652.68,
+            "paymentDate": "2024-11-01",
+            "principalPaid": 4054.67,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 57117.73,
+            "installmentNumber": 11,
+            "interestPaid": 612.13,
+            "paymentDate": "2024-12-01",
+            "principalPaid": 4095.22,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 52981.56,
+            "installmentNumber": 12,
+            "interestPaid": 571.18,
+            "paymentDate": "2025-01-01",
+            "principalPaid": 4136.17,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 48804.03,
+            "installmentNumber": 13,
+            "interestPaid": 529.82,
+            "paymentDate": "2025-02-01",
+            "principalPaid": 4177.53,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 44584.72,
+            "installmentNumber": 14,
+            "interestPaid": 488.04,
+            "paymentDate": "2025-03-01",
+            "principalPaid": 4219.31,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 40323.22,
+            "installmentNumber": 15,
+            "interestPaid": 445.85,
+            "paymentDate": "2025-04-01",
+            "principalPaid": 4261.5,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 36019.1,
+            "installmentNumber": 16,
+            "interestPaid": 403.23,
+            "paymentDate": "2025-05-01",
+            "principalPaid": 4304.12,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 31671.95,
+            "installmentNumber": 17,
+            "interestPaid": 360.19,
+            "paymentDate": "2025-06-01",
+            "principalPaid": 4347.16,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 27281.32,
+            "installmentNumber": 18,
+            "interestPaid": 316.72,
+            "paymentDate": "2025-07-01",
+            "principalPaid": 4390.63,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 22846.79,
+            "installmentNumber": 19,
+            "interestPaid": 272.81,
+            "paymentDate": "2025-08-01",
+            "principalPaid": 4434.53,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 18367.91,
+            "installmentNumber": 20,
+            "interestPaid": 228.47,
+            "paymentDate": "2025-09-01",
+            "principalPaid": 4478.88,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 13844.24,
+            "installmentNumber": 21,
+            "interestPaid": 183.68,
+            "paymentDate": "2025-10-01",
+            "principalPaid": 4523.67,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 9275.33,
+            "installmentNumber": 22,
+            "interestPaid": 138.44,
+            "paymentDate": "2025-11-01",
+            "principalPaid": 4568.9,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 4660.74,
+            "installmentNumber": 23,
+            "interestPaid": 92.75,
+            "paymentDate": "2025-12-01",
+            "principalPaid": 4614.59,
+            "totalPayment": 4707.35
+        },
+        {
+            "endingBalance": 0.0,
+            "installmentNumber": 24,
+            "interestPaid": 46.61,
+            "paymentDate": "2026-01-01",
+            "principalPaid": 4660.74,
+            "totalPayment": 4707.35
+        }
+    ],
+    "monthlyEMI": 4707.35
+}
